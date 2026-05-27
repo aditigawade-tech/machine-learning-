@@ -136,4 +136,4 @@ This project is a beginner-friendly Machine Learning project that demonstrates h
 
 ## 👨‍💻 Author
 
-**Your Name**
+**Aditi**
