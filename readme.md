@@ -1,4 +1,4 @@
-# 🌸 Iris Flower Classification using Logistic Regression
+#  Iris Flower Classification using Logistic Regression
 
 ## 📌 Project Overview
 This project demonstrates a **Machine Learning Logistic Regression Model** built using the famous **Iris Dataset**.  
